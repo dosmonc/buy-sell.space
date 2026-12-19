@@ -27,4 +27,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://buy-sell.space/sitemap.xml
+Sitemap: https://tyspace.pages.dev/sitemap.xml

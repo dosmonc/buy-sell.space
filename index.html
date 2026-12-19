@@ -1,390 +1,300 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="google-site-verification" content="J9sARP59u7XJIdhpo0eAMt4jyJlU6AGOxqSnpuweBYc">
-<title>tyspace — analytics workspace for rankops.net, buy-sell.land &amp; fatherdust.com</title>
-<meta name="description" content="tyspace is a free, public analytics workspace for three Charlotte, NC properties: rankops.net, buy-sell.land and fatherdust.com. Interactive charts, filters and a sortable content table — all computed from a synthetic demo dataset.">
-<meta name="robots" content="index, follow">
-<meta name="author" content="Tyler Moncrieff">
-<meta name="color-scheme" content="dark light">
-<link rel="canonical" href="https://buy-sell.space/">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="tyspace — analytics workspace for rankops.net, buy-sell.land &amp; fatherdust.com">
-<meta property="og:description" content="A demo analytics workspace: synthetic KPI cards, interactive charts, a sortable content table and filters across three sites.">
-<meta property="og:url" content="https://buy-sell.space/">
-<meta property="og:site_name" content="tyspace">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="tyspace — analytics workspace">
-<meta name="twitter:description" content="Interactive demo charts and filters across rankops.net, buy-sell.land and fatherdust.com.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/app.css">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "tyspace",
-  "url": "https://buy-sell.space/",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Any modern browser",
-  "description": "A public analytics demo for rankops.net, buy-sell.land and fatherdust.com using synthetic figures with KPI cards, interactive charts, a sortable content table and filters.",
-  "isAccessibleForFree": true,
-  "author": { "@type": "Person", "name": "Tyler Moncrieff", "url": "https://rankops.net/about/tyler/" },
-  "publisher": { "@type": "Person", "name": "Tyler Moncrieff" }
-}
-</script>
-<script>
-  /* set the theme before first paint to avoid a flash */
-  (function () {
-    try {
-      var saved = localStorage.getItem('tyspace-theme');
-      var t = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-      document.documentElement.setAttribute('data-theme', t);
-    } catch (e) {}
-  })();
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="author" content="Tyler Moncrieff">
+  <meta name="description" content="Tyler Moncrieff builds AI systems, technical SEO infrastructure, and automation for real-world businesses. Founder of RankOps in Charlotte, North Carolina.">
+  <link rel="canonical" href="https://tyspace.pages.dev/">
+  <title>Tyler Moncrieff — AI Systems &amp; Search Infrastructure</title>
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Tyler Moncrieff — AI Systems &amp; Search Infrastructure">
+  <meta property="og:description" content="Technology entrepreneur building AI systems, technical SEO infrastructure, and automation.">
+  <meta property="og:url" content="https://tyspace.pages.dev/">
+  <meta property="og:image" content="https://i.postimg.cc/tgwKR5gD/tyler-moncrieff-jpg.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tyler Moncrieff — AI Systems &amp; Search Infrastructure">
+  <meta name="twitter:description" content="Technology entrepreneur building AI systems, technical SEO infrastructure, and automation.">
+  <meta name="twitter:image" content="https://i.postimg.cc/tgwKR5gD/tyler-moncrieff-jpg.png">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://tyspace.pages.dev/#website",
+        "name": "tyspace",
+        "url": "https://tyspace.pages.dev/",
+        "description": "Portfolio of Tyler Moncrieff's technical systems, research, and selected projects.",
+        "publisher": { "@id": "https://rankops.net/about/tyler/" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://tyspace.pages.dev/#webpage",
+        "url": "https://tyspace.pages.dev/",
+        "name": "Tyler Moncrieff — AI Systems & Search Infrastructure",
+        "isPartOf": { "@id": "https://tyspace.pages.dev/#website" },
+        "mainEntity": { "@id": "https://rankops.net/about/tyler/" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://rankops.net/about/tyler/",
+        "name": "Tyler Moncrieff",
+        "url": "https://rankops.net/about/tyler/",
+        "mainEntityOfPage": { "@id": "https://tyspace.pages.dev/#webpage" },
+        "jobTitle": "AI Solutions Architect and Technical Strategist",
+        "description": "Technology entrepreneur and founder of RankOps, focused on AI systems, technical SEO, search visibility architecture, software, and business automation.",
+        "image": "https://i.postimg.cc/tgwKR5gD/tyler-moncrieff-jpg.png",
+        "telephone": "+1-828-471-0032",
+        "email": "tyler@rankops.net",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Charlotte",
+          "addressRegion": "NC",
+          "addressCountry": "US"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "RankOps",
+          "url": "https://rankops.net/"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/tyler-moncrieff",
+          "https://github.com/dosmonc",
+          "https://amazon.com/author/tylerm",
+          "https://dev.to/rankops",
+          "https://dot.cards/ty"
+        ],
+        "subjectOf": [
+          {
+            "@type": "Article",
+            "name": "Best AEO Agencies in 2026: 11 Compared, With Prices",
+            "url": "https://peakanswer.com/blog/best-aeo-agencies",
+            "publisher": { "@type": "Organization", "name": "Peak Answer" },
+            "about": { "@type": "Organization", "name": "RankOps", "url": "https://rankops.net/" }
+          },
+          {
+            "@type": "Article",
+            "name": "RankOps AI Offers Local Businesses a New AI Visibility Service",
+            "url": "https://linkbuildingapp.com/news/rankops-ai-local-visibility",
+            "publisher": { "@type": "Organization", "name": "Link Building App" },
+            "about": { "@type": "Organization", "name": "RankOps", "url": "https://rankops.net/" }
+          }
+        ],
+        "knowsAbout": [
+          "Artificial intelligence",
+          "Large language models",
+          "AI workflow orchestration",
+          "Technical SEO",
+          "Generative Engine Optimization",
+          "Answer Engine Optimization",
+          "Shopify SEO",
+          "Structured data",
+          "Software development",
+          "Workflow automation",
+          "Search visibility architecture"
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to dashboard</a>
-<div class="scrim" id="scrim" hidden></div>
-
-<div class="app">
-  <!-- ============ SIDEBAR ============ -->
-  <aside class="sidebar" id="sidebar" aria-label="Workspace navigation">
-    <a class="brand" href="/" aria-label="tyspace home">
-      <span class="brand-mark" aria-hidden="true">ty</span>
-      <span class="brand-copy">
-        <strong>tyspace</strong>
-        <span>analytics workspace</span>
-      </span>
-    </a>
-
-    <div>
-      <div class="side-label">
-        <span class="eyebrow">Properties</span>
-        <span class="eyebrow" aria-hidden="true">Visits</span>
-      </div>
-      <ul class="prop-list" id="propList">
-        <!-- populated by app.js -->
-      </ul>
-    </div>
-
-    <div>
-      <div class="side-label"><span class="eyebrow">Navigate</span></div>
-      <ul class="side-nav">
-        <li><a href="#overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Overview</a></li>
-        <li><a href="#trend-panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 3 5-8 4 5"/><path d="M3 21h18"/></svg>Traffic trend</a></li>
-        <li><a href="#channels-panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M12 3v9h9a9 9 0 0 0-9-9z"/></svg>Channel mix</a></li>
-        <li><a href="#pages-panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Content table</a></li>
-        <li><a href="audit.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Priority plan <span class="side-new">LOCAL</span></a></li>
-        <li><a href="real-data.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18V9M10 18V5M16 18v-6M21 18H3"/></svg>Real-data guide</a></li>
-        <li><a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 8h.01"/></svg>About &amp; founder</a></li>
-        <li><a href="https://github.com/dosmonc/buy-sell.space" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>Source on GitHub</a></li>
-      </ul>
-    </div>
-
-    <div class="side-foot">
-      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
-        <svg class="tt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-        <span class="tt-track" aria-hidden="true"><span class="tt-thumb"></span></span>
-        <span class="tt-label" id="themeLabel">Dark</span>
-      </button>
-      <p><strong>Demo dataset.</strong> Every figure here is synthetic and generated in your browser — no cookies, no tracking, no real visitor data. The real-data guide explains the work required to replace the simulation safely.</p>
-      <p>Built by <a href="https://rankops.net" rel="noopener">RankOps</a> · Charlotte, NC</p>
-    </div>
-  </aside>
-
-  <!-- ============ MAIN ============ -->
-  <div class="main">
-    <header class="topbar">
-      <button class="drawer-toggle" id="drawerToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-      <div class="tb-title">
-        <h1 id="pageTitle">Overview — all properties</h1>
-        <p id="pageSub">rankops.net · buy-sell.land · fatherdust.com</p>
-      </div>
-      <div class="tb-actions">
-        <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>Demo data</span>
-        <button class="btn ghost icon" id="shareBtn" type="button" aria-label="Copy a link to this view" title="Copy a link to this view">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></svg>
-        </button>
-        <button class="btn primary" id="exportBtn" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-          <span>Export CSV</span>
-        </button>
-      </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="Tyler Moncrieff home">
+        <span class="monogram" aria-hidden="true">TM</span>
+        <span>tyspace<span class="wordmark-dot">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-workspace" href="workspace.html">Workspace <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
 
-    <main class="content" id="main">
-      <!-- intro -->
-      <section class="page-intro" id="overview" aria-labelledby="introHeading">
-        <div>
-          <span class="eyebrow" id="introEyebrow">tyspace / dashboard</span>
-          <h2 id="introHeading">Every property, <span class="accent">one demo read</span>.</h2>
-          <p id="introCopy">Explore sample traffic, AI citations and leads for three properties. These figures are generated demo data, not measurements.</p>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> TECHNOLOGY FOUNDER · CHARLOTTE, NC</p>
+          <h1 id="hero-title">I build useful systems at the intersection of <span>AI, search,</span> and software.</h1>
+          <p class="hero-summary">I’m Tyler Moncrieff, founder of RankOps. I turn complex business needs into practical AI workflows, dependable web infrastructure, and search systems people—and machines—can understand.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+            <a class="button button-light" href="mailto:tyler@rankops.net">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="profile-links" aria-label="Professional profiles">
+            <a href="https://www.linkedin.com/in/tyler-moncrieff" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/dosmonc" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://rankops.net/about/tyler/" target="_blank" rel="noopener noreferrer">RankOps profile <span aria-hidden="true">↗</span></a>
+            <a href="https://dev.to/rankops" target="_blank" rel="noopener noreferrer">dev.to <span aria-hidden="true">↗</span></a>
+            <a href="https://amazon.com/author/tylerm" target="_blank" rel="noopener noreferrer">Amazon Author <span aria-hidden="true">↗</span></a>
+            <a href="https://dot.cards/ty" target="_blank" rel="noopener noreferrer">dot.cards <span aria-hidden="true">↗</span></a>
+            <a href="https://tbuilds.pages.dev" target="_blank" rel="noopener noreferrer">Earlier technical portfolio <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-        <div class="intro-meta">
-          <span>Range <b id="metaRange">Last 30 days</b></span>
-          <span>Scope <b id="metaScope">All properties</b></span>
-          <span>Updated <b id="metaUpdated">—</b></span>
+        <figure class="portrait">
+          <div class="portrait-art" role="img" aria-label="Tyler Moncrieff profile card">
+            <span class="portrait-label">TYLER MONCRIEFF · 01</span>
+            <span class="portrait-monogram" aria-hidden="true">TM</span>
+            <span class="portrait-caption" aria-hidden="true">AI / SEARCH / SYSTEMS</span>
+          </div>
+          <figcaption><span>Independent builder</span><span>Charlotte, North Carolina</span></figcaption>
+        </figure>
+        <div class="hero-index" aria-hidden="true"><span>01</span> / SYSTEMS THINKING · PROOF-LED DELIVERY</div>
+      </section>
+
+      <section class="proof-strip" aria-label="Selected project scale">
+        <div><strong>241</strong><span>live neighborhood pages</span></div>
+        <div><strong>25</strong><span>North Carolina cities</span></div>
+        <div><strong>17</strong><span>industry models</span></div>
+        <div><strong>219</strong><span>offline orchestration tests</span></div>
+      </section>
+
+      <section class="section work-section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">SELECTED WORK</p><h2 id="work-title">Systems built to be useful.</h2></div>
+          <p>From controlled e-commerce SEO to geographic search infrastructure and practical automation.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-feature">
+            <div class="project-top"><span class="project-number">01</span><span class="project-kind">E-COMMERCE · GOVERNANCE</span></div>
+            <h3>RankOps E-commerce SEO Failsafe</h3>
+            <p>A review-first Shopify workflow that turns product catalogs and manufacturer evidence into controlled, auditable SEO deliverables.</p>
+            <div class="project-metrics">
+              <span><b>16,696</b> export rows reconciled</span>
+              <span><b>1,022</b> product handles classified</span>
+              <span><b>210</b> claims mapped to 29 official documents</span>
+            </div>
+            <p class="project-footnote">18 evidence-backed PDP drafts, 4 collection pilots, 5 technical patches, and a 34-link plan; 0 invalid documents or claims. Publication remained locked pending authorization.</p>
+            <a class="text-link" href="https://rankops.net/services/ecommerce-seo/" target="_blank" rel="noopener noreferrer">Explore the service <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">02</span><span class="project-kind">SEARCH · DATA SYSTEMS</span></div>
+            <h3>Neighborhood AI Visibility HQ</h3>
+            <p>The Moncrieff Method: deterministic audits, entity resolution, answer-first content, structured data, internal linking, and dated visibility tracking.</p>
+            <div class="metric-callout"><b>241</b><span>pages across 25 cities<br>and 17 industry models</span></div>
+            <a class="text-link" href="https://rankops.net/neighborhoods/" target="_blank" rel="noopener noreferrer">View the system <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">03</span><span class="project-kind">PLATFORM · LEAD SYSTEMS</span></div>
+            <h3>Buy-Sell.Land</h3>
+            <p>A North Carolina land platform spanning all 100 counties, with separate buyer and seller journeys, an estimator, and a connected CRM workflow.</p>
+            <a class="text-link" href="https://buy-sell.land/" target="_blank" rel="noopener noreferrer">Visit the platform <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">04</span><span class="project-kind">AI · ORCHESTRATION</span></div>
+            <h3>AI Hivemind</h3>
+            <p>A multi-component LLM orchestration prototype with dispatch, specialist workers, summarization, and quality checks.</p>
+            <div class="metric-callout"><b>219</b><span>successful offline<br>tests recorded</span></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">05</span><span class="project-kind">CLIENT WORK · LOCAL DATA</span></div>
+            <h3>Call Triple B</h3>
+            <p>A local service website and driving-data research hub with text-first lead intake.</p>
+            <a class="text-link" href="https://calltripleb.com/charlotte-driving-data/" target="_blank" rel="noopener noreferrer">View the research hub <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">06</span><span class="project-kind">OPERATIONS · INTELLIGENCE</span></div>
+            <h3>Sales &amp; Prospect Intelligence</h3>
+            <p>A 37-field lead model for qualification, domain deduplication, follow-up history, and reporting.</p>
+          </article>
+        </div>
+        <p class="project-note">Other independent prototypes include Guardian Ledger, WebFix24, GPT Prompt Vault, YouTube Niche Generator, and ShowUp.</p>
+      </section>
+
+      <section class="section capabilities-section" id="capabilities" aria-labelledby="capabilities-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">CAPABILITIES</p><h2 id="capabilities-title">Strategy with hands-on delivery.</h2></div>
+          <p>Technical depth across architecture, implementation, review, and release.</p>
+        </div>
+        <div class="capability-grid">
+          <article><span>01</span><h3>AI systems</h3><p>LLM workflows, agent orchestration, prompt architecture, human review gates.</p></article>
+          <article><span>02</span><h3>Search engineering</h3><p>Technical SEO, AEO/GEO, entity architecture, structured data, Shopify.</p></article>
+          <article><span>03</span><h3>Software &amp; automation</h3><p>Python, JavaScript, HTML/CSS, APIs, Google Apps Script, data pipelines.</p></article>
+          <article><span>04</span><h3>Systems delivery</h3><p>Requirements, prototyping, QA, documentation, deployment controls, rollback.</p></article>
         </div>
       </section>
 
-      <!-- The shell is public; the owner's audit is imported locally, never bundled. -->
-      <section class="audit-callout" aria-label="Priority plan">
-        <div class="audit-callout-mark" aria-hidden="true">◈</div>
-        <div class="audit-callout-copy"><span>RANKOPS / LOCAL WORKSPACE</span><h3>Your audit, turned into action.</h3><p>Work through priorities and decisions privately in this browser. No audit content is published with this site.</p></div>
-        <a class="btn audit-callout-link" href="audit.html">Open priority plan <span aria-hidden="true">↗</span></a>
+      <section class="section evidence-section" aria-labelledby="evidence-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">EXTERNAL EVIDENCE</p><h2 id="evidence-title">Context matters. So does attribution.</h2></div>
+          <p>Selected references are presented as coverage—not endorsements or guarantees.</p>
+        </div>
+        <div class="evidence-grid">
+          <article class="evidence-card">
+            <div class="project-top"><span class="project-kind">INDUSTRY COVERAGE · 2026</span><span class="evidence-mark">↗</span></div>
+            <h3>Peak Answer</h3>
+            <p>Discusses RankOps in a supplementary selection within its AEO agency comparison, outside the principal 11-agency comparison.</p>
+            <p class="evidence-limit">Editorial independence has not been confirmed. This is not a ranking or endorsement.</p>
+            <a class="text-link" href="https://peakanswer.com/blog/best-aeo-agencies" target="_blank" rel="noopener noreferrer">Read the original source <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="evidence-card">
+            <div class="project-top"><span class="project-kind">BUSINESS MEDIA</span><span class="evidence-mark">↗</span></div>
+            <h3>Link Building App</h3>
+            <p>Coverage describing RankOps’ AI visibility service for local businesses.</p>
+            <p class="evidence-limit">Media coverage supports awareness of the business; it is not an independent performance evaluation.</p>
+            <a class="text-link" href="https://linkbuildingapp.com/news/rankops-ai-local-visibility" target="_blank" rel="noopener noreferrer">Read the original source <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="evidence-note">For Tyler’s methods and first-party proof pages, see <a href="https://rankops.net/proof/" target="_blank" rel="noopener noreferrer">RankOps research and proof ↗</a>.</p>
+        <p class="evidence-note">Source records and wording were supplied by Tyler; publisher pages should be rechecked before relying on them. More coverage will be added only with a direct source and clear evidence classification.</p>
       </section>
 
-      <!-- controls -->
-      <section class="controls" aria-label="Dashboard filters">
-        <div class="ctrl-group">
-          <span class="ctrl-label" id="rangeLabel">Range</span>
-          <div class="segmented" id="rangePresets" role="group" aria-labelledby="rangeLabel">
-            <button class="seg" type="button" data-range="7d" aria-pressed="false">7D</button>
-            <button class="seg" type="button" data-range="30d" aria-pressed="true">30D</button>
-            <button class="seg" type="button" data-range="90d" aria-pressed="false">90D</button>
-            <button class="seg" type="button" data-range="12m" aria-pressed="false">12M</button>
-            <button class="seg" type="button" data-range="ytd" aria-pressed="false">YTD</button>
-            <button class="seg" type="button" data-range="all" aria-pressed="false">All</button>
-          </div>
+      <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="eyebrow">ABOUT TYLER</p>
+          <h2 id="about-title">An operator’s mindset, applied to technology.</h2>
+          <p>Before building digital systems, I supervised bridge-construction crews. That work taught me to plan carefully, verify the details, and make sure the finished system holds up outside the drawing board.</p>
+          <p>Today I lead RankOps, develop Buy-Sell.Land, and build practical AI and software projects. I’m self-directed, evidence-conscious, and comfortable owning a project from first requirements through release.</p>
         </div>
-
-        <div class="ctrl-group">
-          <span class="ctrl-label" id="customLabel">Custom</span>
-          <div class="date-range">
-            <input class="date-input" type="date" id="dateFrom" aria-labelledby="customLabel" title="Start date">
-            <span class="to" aria-hidden="true">→</span>
-            <input class="date-input" type="date" id="dateTo" aria-labelledby="customLabel" title="End date">
-          </div>
-        </div>
-
-        <div class="ctrl-group">
-          <label class="ctrl-label" for="fSegment">Segment</label>
-          <span class="select-wrap"><select id="fSegment" aria-label="Traffic segment"></select></span>
-        </div>
-
-        <div class="ctrl-group">
-          <label class="ctrl-label" for="fDevice">Device</label>
-          <span class="select-wrap"><select id="fDevice" aria-label="Device"></select></span>
-        </div>
-
-        <div class="ctrl-group">
-          <label class="ctrl-label" for="fEngine">AI source</label>
-          <span class="select-wrap"><select id="fEngine" aria-label="AI engine"></select></span>
-        </div>
-
-        <div class="ctrl-group push">
-          <button class="btn" id="compareBtn" type="button" aria-pressed="true" title="Overlay the previous period of equal length">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l5-5 4 3 3-5 4 4"/><path d="M4 20h16"/></svg>
-            Compare
-          </button>
-          <button class="btn" id="resetBtn" type="button" title="Reset every filter">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
-            Reset
-          </button>
-        </div>
+        <aside class="about-facts" aria-label="Experience and education">
+          <div><span>Experience</span><b>Founder · RankOps</b><small>AI search visibility &amp; digital solutions</small></div>
+          <div><span>Consulting</span><b>AI Automation Ally · 2025</b><small>AI-assisted research, content, and SEO workflows</small></div>
+          <div><span>Earlier work</span><b>Bridge construction supervisor</b><small>Reeves Construction · E.S. Wagner LLC</small></div>
+          <div><span>Development</span><b>Self-directed technical education</b><small>AI, software, automation &amp; search systems</small></div>
+          <div><span>Education</span><b>GED · independent technical study</b><small>Continuing hands-on learning across software and AI</small></div>
+          <div><span>Recognition</span><b>AISA AI Skills &amp; Fluency · 2026</b><small>Superhuman AI Workplace Proficiency · 2025</small></div>
+        </aside>
       </section>
 
-      <div class="active-filters" id="activeFilters" aria-live="polite">
-        <!-- chips injected -->
-      </div>
-
-      <!-- KPI cards -->
-      <section aria-labelledby="kpiHeading">
-        <h2 class="sr-only" id="kpiHeading">Key metrics</h2>
-        <div class="kpis" id="kpis"></div>
+      <section class="creative-note" aria-labelledby="creative-title">
+        <div><p class="eyebrow">CREATIVE WORK</p><h2 id="creative-title">A different kind of building.</h2><p>Father Dust is Tyler’s independent music and label project, kept distinct from RankOps’ business and client work.</p></div>
+        <a class="text-link" href="https://fatherdust.com/" target="_blank" rel="noopener noreferrer">Visit Father Dust <span aria-hidden="true">↗</span></a>
       </section>
 
-      <!-- trend + channels -->
-      <section class="grid main-split" aria-label="Trend and channel mix">
-        <article class="panel" id="trend-panel">
-          <div class="panel-head">
-            <div class="ph-copy">
-              <h3 class="panel-title">Trend <span class="tag" id="trendTag">visitors</span></h3>
-              <p class="panel-sub" id="trendSub">Daily visitors</p>
-            </div>
-            <div class="panel-tools">
-              <div class="mini-tabs" id="metricTabs" role="group" aria-label="Choose metric">
-                <button type="button" data-metric="visitors" aria-pressed="true">Visitors</button>
-                <button type="button" data-metric="citations" aria-pressed="false">Citations</button>
-                <button type="button" data-metric="leads" aria-pressed="false">Leads</button>
-                <button type="button" data-metric="visibility" aria-pressed="false">Score</button>
-              </div>
-            </div>
-          </div>
-          <div class="panel-body tight">
-            <div class="chart-legend" id="trendLegend" style="padding:6px 0 4px"></div>
-            <div class="chart" id="trendChart" role="img" aria-label="Trend chart. Use the table below for the same data in text form."></div>
-          </div>
-        </article>
-
-        <article class="panel" id="channels-panel">
-          <div class="panel-head">
-            <div class="ph-copy">
-              <h3 class="panel-title">Channel mix</h3>
-              <p class="panel-sub" id="channelSub">Share of visits · click a slice to filter</p>
-            </div>
-          </div>
-          <div class="panel-body">
-            <div class="donut-wrap">
-              <div class="donut" id="channelDonut"></div>
-              <div class="donut-legend" id="channelLegend"></div>
-            </div>
-          </div>
-        </article>
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow">CONTACT</p>
+        <h2 id="contact-title">Have a system worth making better?</h2>
+        <p>For AI, search, automation, and technical strategy inquiries.</p>
+        <div class="contact-actions">
+          <a href="mailto:tyler@rankops.net">tyler@rankops.net <span aria-hidden="true">↗</span></a>
+          <a href="tel:+18284710032">(828) 471-0032 <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/tyler-moncrieff" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
       </section>
-
-      <!-- trio -->
-      <section class="grid trio" aria-label="Volume, AI sources and devices">
-        <article class="panel">
-          <div class="panel-head">
-            <div class="ph-copy">
-              <h3 class="panel-title">Volume by period</h3>
-              <p class="panel-sub" id="barsSub">Visitors per month</p>
-            </div>
-            <div class="panel-tools">
-              <div class="mini-tabs" id="barMetricTabs" role="group" aria-label="Bar chart metric">
-                <button type="button" data-metric="visitors" aria-pressed="true">Visits</button>
-                <button type="button" data-metric="citations" aria-pressed="false">Citations</button>
-                <button type="button" data-metric="leads" aria-pressed="false">Leads</button>
-              </div>
-            </div>
-          </div>
-          <div class="panel-body">
-            <div class="chart-legend" id="barsLegend" style="margin-bottom:4px"></div>
-            <div class="bars-v" id="barsChart" role="img" aria-label="Bar chart of volume by period"></div>
-          </div>
-        </article>
-
-        <article class="panel">
-          <div class="panel-head">
-            <div class="ph-copy">
-              <h3 class="panel-title">AI citations by source</h3>
-              <p class="panel-sub" id="engineSub">Times an AI engine named the site</p>
-            </div>
-          </div>
-          <div class="panel-body">
-            <div class="hbars" id="engineBars" role="img" aria-label="Citations by AI engine"></div>
-          </div>
-        </article>
-
-        <article class="panel">
-          <div class="panel-head">
-            <div class="ph-copy">
-              <h3 class="panel-title">Device split</h3>
-              <p class="panel-sub">Where the visits happen</p>
-            </div>
-          </div>
-          <div class="panel-body">
-            <div class="donut-wrap">
-              <div class="donut" id="deviceDonut"></div>
-              <div class="donut-legend" id="deviceLegend"></div>
-            </div>
-          </div>
-        </article>
-      </section>
-
-      <!-- insights -->
-      <section class="insights" id="insights" aria-label="Highlights"></section>
-
-      <!-- table -->
-      <section id="pages-panel">
-        <article class="panel">
-          <div class="table-head-row">
-            <div class="ph-copy">
-              <h3 class="panel-title">Top content</h3>
-              <p class="panel-sub" id="tableSub">Pages ranked by visitors in the selected window</p>
-            </div>
-            <div class="search-wrap">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-              <input type="search" id="tableSearch" placeholder="Filter pages…" aria-label="Filter pages by title or path" autocomplete="off">
-            </div>
-            <div class="ctrl-group" style="margin-left:auto">
-              <label class="ctrl-label" for="pageSize">Rows</label>
-              <span class="select-wrap">
-                <select id="pageSize" aria-label="Rows per page">
-                  <option value="6">6</option>
-                  <option value="8" selected>8</option>
-                  <option value="12">12</option>
-                  <option value="25">25</option>
-                </select>
-              </span>
-            </div>
-          </div>
-
-          <div class="table-scroll">
-            <table id="pagesTable">
-              <caption class="sr-only">Top content by visitors, AI citations and leads for the current filters. Column headers are sortable.</caption>
-              <thead>
-                <tr>
-                  <th scope="col" data-key="title" aria-sort="none"><button class="th-btn" type="button">Page
-                    <span class="sort-caret" aria-hidden="true"><svg class="up" viewBox="0 0 8 6" fill="currentColor"><path d="M4 0l4 6H0z"/></svg><svg class="down" viewBox="0 0 8 6" fill="currentColor"><path d="M4 6L0 0h8z"/></svg></span>
-                  </button></th>
-                  <th scope="col" class="num" data-key="visitors" aria-sort="descending"><button class="th-btn" type="button">Visitors
-                    <span class="sort-caret" aria-hidden="true"><svg class="up" viewBox="0 0 8 6" fill="currentColor"><path d="M4 0l4 6H0z"/></svg><svg class="down" viewBox="0 0 8 6" fill="currentColor"><path d="M4 6L0 0h8z"/></svg></span>
-                  </button></th>
-                  <th scope="col" class="num" data-key="delta" aria-sort="none"><button class="th-btn" type="button">Δ vs prev
-                    <span class="sort-caret" aria-hidden="true"><svg class="up" viewBox="0 0 8 6" fill="currentColor"><path d="M4 0l4 6H0z"/></svg><svg class="down" viewBox="0 0 8 6" fill="currentColor"><path d="M4 6L0 0h8z"/></svg></span>
-                  </button></th>
-                  <th scope="col" class="num" data-key="citations" aria-sort="none"><button class="th-btn" type="button">AI citations
-                    <span class="sort-caret" aria-hidden="true"><svg class="up" viewBox="0 0 8 6" fill="currentColor"><path d="M4 0l4 6H0z"/></svg><svg class="down" viewBox="0 0 8 6" fill="currentColor"><path d="M4 6L0 0h8z"/></svg></span>
-                  </button></th>
-                  <th scope="col" class="num" data-key="leads" aria-sort="none"><button class="th-btn" type="button">Leads
-                    <span class="sort-caret" aria-hidden="true"><svg class="up" viewBox="0 0 8 6" fill="currentColor"><path d="M4 0l4 6H0z"/></svg><svg class="down" viewBox="0 0 8 6" fill="currentColor"><path d="M4 6L0 0h8z"/></svg></span>
-                  </button></th>
-                  <th scope="col" class="num" data-key="secs" aria-sort="none"><button class="th-btn" type="button">Avg time
-                    <span class="sort-caret" aria-hidden="true"><svg class="up" viewBox="0 0 8 6" fill="currentColor"><path d="M4 0l4 6H0z"/></svg><svg class="down" viewBox="0 0 8 6" fill="currentColor"><path d="M4 6L0 0h8z"/></svg></span>
-                  </button></th>
-                  <th scope="col" class="num" data-key="citeRate" aria-sort="none"><button class="th-btn" type="button">Cite rate
-                    <span class="sort-caret" aria-hidden="true"><svg class="up" viewBox="0 0 8 6" fill="currentColor"><path d="M4 0l4 6H0z"/></svg><svg class="down" viewBox="0 0 8 6" fill="currentColor"><path d="M4 6L0 0h8z"/></svg></span>
-                  </button></th>
-                </tr>
-              </thead>
-              <tbody id="pagesBody"></tbody>
-            </table>
-            <div id="tableEmpty" hidden>
-              <div class="empty-state">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-                <strong>No pages match that filter</strong>
-                <p>Try a shorter search term, a wider date range, or clear the segment filter.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="table-foot">
-            <span id="rowSummary">—</span>
-            <div class="pager" id="pager"></div>
-          </div>
-        </article>
-      </section>
-
-      <footer class="site-foot">
-        <span>© 2026 <a href="https://rankops.net" rel="noopener">RankOps</a> · tyspace · Charlotte, NC</span>
-        <nav aria-label="Properties">
-          <a href="https://rankops.net" rel="noopener">rankops.net ↗</a>
-          <a href="https://buy-sell.land" rel="noopener">buy-sell.land ↗</a>
-          <a href="https://fatherdust.com" rel="noopener">fatherdust.com ↗</a>
-          <a href="about.html">about</a>
-        </nav>
-      </footer>
     </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="/"><span class="monogram" aria-hidden="true">TM</span><span>tyspace<span class="wordmark-dot">.</span></span></a>
+      <p>Built by Tyler Moncrieff · Charlotte, North Carolina</p>
+      <nav aria-label="More links">
+        <a href="https://rankops.net/" target="_blank" rel="noopener noreferrer">RankOps</a>
+        <a href="https://buy-sell.land/" target="_blank" rel="noopener noreferrer">Buy-Sell.Land</a>
+        <a href="https://github.com/dosmonc" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="workspace.html">Workspace</a>
+      </nav>
+    </footer>
   </div>
-</div>
-
-<div class="tooltip" id="tooltip" role="status" aria-live="off"></div>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-<div class="sr-only" id="a11yStatus" aria-live="polite" role="status"></div>
-
-<script src="assets/js/data.js"></script>
-<script src="assets/js/app.js"></script>
 </body>
 </html>
