@@ -1,11 +1,12 @@
 # tyspace
 
-A static workspace for RankOps, buy-sell.land and Father Dust. The analytics dashboard is a **synthetic demo**, not a live account connection. The RankOps priority workspace imports a private audit into the owner's browser; the audit itself is not in this public repository.
+A static portfolio for Tyler Moncrieff, founder of RankOps, with a retained demo analytics workspace for RankOps, buy-sell.land and Father Dust. The analytics dashboard is a **synthetic demo**, not a live account connection. The RankOps priority workspace imports a private audit into the owner's browser; the audit itself is not in this public repository.
 
-- `/` — sample analytics for the three properties, with filters, charts and a sortable table.
+- `/` — Tyler's portfolio: selected projects, capabilities, contact and professional profiles.
+- `/workspace.html` — sample analytics for the three properties, with filters, charts and a sortable table.
 - `/audit.html` — a local-first audit workspace: the original document, 26 priorities, 37 decisions, plus site findings, research captures, deadlines and other action tables.
 - `/real-data.html` — a step-by-step roadmap for replacing the demo responsibly.
-- `/about.html` — founder and property information.
+- `/about.html` — additional founder and property information.
 
 ## Use the audit privately
 
@@ -26,7 +27,7 @@ No build step or runtime dependencies are required. From the repository root:
 python3 -m http.server 8080 --bind 0.0.0.0
 ```
 
-Open `http://localhost:8080/`. Serve only this public repo directory, **never** a parent directory containing the private audit or backups. `_headers` adds no-store/noindex and a restrictive Content Security Policy on Cloudflare Pages; equivalent headers should be configured on another host. Search-engine `noindex` is not authentication.
+Open `http://localhost:8080/` for the portfolio or `http://localhost:8080/workspace.html` for the synthetic dashboard. Serve only this public repo directory, **never** a parent directory containing the private audit or backups. `_headers` adds no-store/noindex and a restrictive Content Security Policy on Cloudflare Pages; equivalent headers should be configured on another host. Search-engine `noindex` is not authentication.
 
 ## Test the importer
 
@@ -54,10 +55,12 @@ The historic `window.TYSPACE` shape is an implementation detail of the demo, not
 ## Files
 
 ```text
-index.html                 public synthetic analytics dashboard
+index.html                 public Tyler Moncrieff portfolio
+workspace.html             public synthetic analytics dashboard
 audit.html                 public shell; imports private text or backup locally
 real-data.html             migration roadmap
-about.html                 founder/entity page
+about.html                 founder and property information
+assets/css/portfolio.css   responsive portfolio styles
 assets/js/data.js          synthetic data generator
 assets/js/app.js           demo aggregation and interactive charts
 assets/js/audit.js         local audit parser, decisions and status UI
@@ -70,4 +73,4 @@ robots.txt, sitemap.xml, llms.txt
 
 ## Deploy
 
-Cloudflare Pages can serve the repository root without a build command. Verify that the Pages project is connected to this repository and that its production branch is `main`; preview branch deployments do not automatically become production. Do not upload private source text or backups as build artifacts. After merging an approved change, verify the Pages deployment and live site; roll back in Cloudflare if necessary.
+Cloudflare Pages can serve the repository root without a build command. The canonical portfolio URL is `https://tyspace.pages.dev/`; Cloudflare Pages project naming/domain binding is configured outside this repository, so the Pages project must be named `tyspace` (or have that custom domain assigned). Verify that the project is connected to this repository and that its production branch is `main`; preview branch deployments do not automatically become production. Do not upload private source text or backups as build artifacts. After merging an approved change, verify the Pages deployment and live site; roll back in Cloudflare if necessary.
