@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {onRequest} from '../functions/api/measured.js';
+const token='x'.repeat(64);
+const env={TYSPACE_OWNER_TOKEN:token,GA4_RANKOPS_ID:'499148494'};
+const req=(query='',auth='',method='GET')=>new Request('https://example.test/api/measured'+query,{method,headers:auth?{Authorization:'Bearer '+auth}:{}});
+let r=await onRequest({request:req(),env}); assert.equal(r.status,401); assert.equal(r.headers.get('Cache-Control'),'private, no-store');
+r=await onRequest({request:req('',token),env:{}});assert.equal(r.status,401);
+r=await onRequest({request:req('',token,'POST'),env});assert.equal(r.status,405);
+r=await onRequest({request:req('?property=__proto__',token),env});assert.equal(r.status,400);
+r=await onRequest({request:req('?days=365',token),env});assert.equal(r.status,400);
+r=await onRequest({request:req('?property=rankops&days=30',token),env});assert.equal(r.status,200);const body=await r.json();assert.equal(body.ga.status,'not configured');assert.equal(body.leads,null);assert.equal(body.citations,null);assert.equal(new Date(body.range.end)-new Date(body.range.start),29*86400000);
+r=await onRequest({request:req('',token),env:{...env,GOOGLE_SERVICE_ACCOUNT_JSON:'bad'}});assert.equal(r.status,503);
+console.log('Owner authentication, fail-closed configuration, method, range and missing metrics verified.');
