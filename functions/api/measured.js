@@ -1,3 +1,4 @@
+import {cloudflareTraffic} from '../_lib/cloudflare-traffic.js';
 import {oauthConfigured,refreshAccess} from '../_lib/tyspace-oauth.js';
 // Private read-only Google analytics endpoint for Cloudflare Pages.
 const enc = new TextEncoder();
@@ -78,10 +79,10 @@ export async function onRequest({request,env}) {
   if(!Object.hasOwn(properties,property)||![7,30,90].includes(days)) return response({error:'Invalid filters'},400);
   const dates=range(days), [gaVar,gscVar]=properties[property], gaId=env[gaVar], site=env[gscVar];
   const gaConfigured=typeof gaId==='string'&&/^\d+$/.test(gaId), gscConfigured=typeof site==='string'&&site.length>0;
-  const result={property,range:dates,observedAt:new Date().toISOString(),ga:{status:'not configured'},gsc:{status:'not configured'},leads:null,citations:null};
+  const result={property,range:dates,observedAt:new Date().toISOString(),ga:{status:'not configured'},gsc:{status:'not configured'},cf:await cloudflareTraffic(env,property,dates),leads:null,citations:null};
   if((!env.GOOGLE_SERVICE_ACCOUNT_JSON&&!oauthConfigured(env))||(!gaConfigured&&!gscConfigured)) return response(result);
   let token;
-  try{token=oauthConfigured(env)?await refreshAccess(env):null;if(!token&&env.GOOGLE_SERVICE_ACCOUNT_JSON)token=await googleToken(env.GOOGLE_SERVICE_ACCOUNT_JSON);if(!token)return response({error:'Connect Google using the owner form'},503)}catch{return response({error:'Google credentials unavailable or invalid; reconnect if needed'},503)}
+  try{token=oauthConfigured(env)?await refreshAccess(env):null;if(!token&&env.GOOGLE_SERVICE_ACCOUNT_JSON)token=await googleToken(env.GOOGLE_SERVICE_ACCOUNT_JSON);if(!token)return response({error:'Connect Google using the owner form'},503)}catch{if(result.cf.status==='ok'){if(gaConfigured)result.ga.status='unavailable';if(gscConfigured)result.gsc.status='unavailable';return response(result);}return response({error:'Google credentials unavailable or invalid; reconnect if needed'},503)}
   const [a,s]=await Promise.allSettled([gaConfigured?ga(gaId,token,dates):null,gscConfigured?gsc(site,token,dates):null]);
   if(gaConfigured) result.ga=a.status==='fulfilled'?a.value:{status:'unavailable',source:'Google Analytics 4'};
   if(gscConfigured) result.gsc=s.status==='fulfilled'?s.value:{status:'unavailable',source:'Search Console'};
