@@ -1,3 +1,4 @@
+import {oauthConfigured,refreshAccess} from '../_lib/tyspace-oauth.js';
 // Private read-only Google analytics endpoint for Cloudflare Pages.
 const enc = new TextEncoder();
 const properties = {
@@ -78,9 +79,9 @@ export async function onRequest({request,env}) {
   const dates=range(days), [gaVar,gscVar]=properties[property], gaId=env[gaVar], site=env[gscVar];
   const gaConfigured=typeof gaId==='string'&&/^\d+$/.test(gaId), gscConfigured=typeof site==='string'&&site.length>0;
   const result={property,range:dates,observedAt:new Date().toISOString(),ga:{status:'not configured'},gsc:{status:'not configured'},leads:null,citations:null};
-  if(!env.GOOGLE_SERVICE_ACCOUNT_JSON||(!gaConfigured&&!gscConfigured)) return response(result);
+  if((!env.GOOGLE_SERVICE_ACCOUNT_JSON&&!oauthConfigured(env))||(!gaConfigured&&!gscConfigured)) return response(result);
   let token;
-  try{token=await googleToken(env.GOOGLE_SERVICE_ACCOUNT_JSON)}catch{return response({error:'Google credentials unavailable or invalid'},503)}
+  try{token=oauthConfigured(env)?await refreshAccess(env):null;if(!token&&env.GOOGLE_SERVICE_ACCOUNT_JSON)token=await googleToken(env.GOOGLE_SERVICE_ACCOUNT_JSON);if(!token)return response({error:'Connect Google using the owner form'},503)}catch{return response({error:'Google credentials unavailable or invalid; reconnect if needed'},503)}
   const [a,s]=await Promise.allSettled([gaConfigured?ga(gaId,token,dates):null,gscConfigured?gsc(site,token,dates):null]);
   if(gaConfigured) result.ga=a.status==='fulfilled'?a.value:{status:'unavailable',source:'Google Analytics 4'};
   if(gscConfigured) result.gsc=s.status==='fulfilled'?s.value:{status:'unavailable',source:'Search Console'};
