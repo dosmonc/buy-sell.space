@@ -1,0 +1,14 @@
+# Private measured analytics setup
+
+This implementation is a separate measured-data dashboard at /measured, keeping the public synthetic demo unchanged except for a navigation link. It uses the Google Analytics Data API and Search Console API directly, with no Windsor subscription.
+
+## Owner-only setup
+
+1. In your existing Google Cloud project enable Google Analytics Data API and Search Console API. Create a dedicated service account with no project-level roles. Grant it Viewer access in each GA4 property and restricted/read access in each Search Console property. Create a JSON service-account key only if your organization's policy permits it. Do not put it in Git, chat, or browser JavaScript.
+2. In Cloudflare Workers & Pages > tyspace > Settings > Variables and Secrets, store the complete JSON as an encrypted secret named GOOGLE_SERVICE_ACCOUNT_JSON. Store a separate high-entropy random access token (at least 32 characters; e.g. 32 random bytes encoded as hex) as encrypted TYSPACE_OWNER_TOKEN. Store the token privately. The API checks it on the server before querying Google; it never appears in the URL, storage, or a static asset. Do not use a memorable password. Use Cloudflare Access as an additional layer if available.
+3. Configure GA4_RANKOPS_ID (confirmed existing GA4 property ID 499148494), GSC_RANKOPS_SITE (confirmed existing URL-prefix property https://rankops.net/). For the other sites, when verified, supply GA4_LAND_ID, GSC_LAND_SITE, GA4_DUST_ID, GSC_DUST_SITE. GA4 IDs are numerical property IDs, not G- measurement IDs. GSC values must match the exact verified property (URL-prefix or sc-domain:...). Do not assume the other sites already collect data.
+4. Deploy using the existing Pages Git integration (repository root functions/); redeploy when secret bindings change. Do not deploy in a public branch with real credentials or exports. Open /measured and enter your owner token; it stays only in the current page. Clear removes rendered data. The demo remains synthetic.
+5. Verify unauthenticated requests to /api/measured return 401. Compare 30-day sessions, views, search clicks and impressions directly to Google with identical dates. The range ends three UTC calendar days ago, using final Search Console web data and GA4's property timezone. Compare separate totals and dimensions; user counts are not synthesized. Failed and disconnected sources show Unavailable. No real data is cached by this implementation.
+6. AI citation tracking and CRM lead totals remain unavailable until independent, approved read-only sources are implemented. Any future addition needs explicit source definitions and privacy review.
+
+No paid services are introduced by this code. Existing Cloudflare and Google API usage remains subject to their limits. The code does not provision or authorize Google credentials or perform production deployment itself.
